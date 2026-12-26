@@ -3,7 +3,7 @@
    а новые записи RotoWire печатает заготовками для вставки в NEWS. */
 
 /* Когда данные последний раз сверяли с источниками (MSK). */
-const UPDATED = "2026-12-26 20:28";
+const UPDATED = "2026-12-27 00:31";
 
 /* Турнир, ради которого считается вкладка риска. */
 const EVENT = {name:"US Open", mainDraw:"2026-08-30"};
@@ -149,6 +149,14 @@ const TOURN = {
 /* tour — atp/wta, rank — место в рейтинге на 25.08.2026 (live-tennis.eu),
    repl — кто вошёл в сетку вместо снявшегося. */
 const NEWS = [
+  {ts:"2026-12-26 12:00", who:"Joao Fonseca", whoRu:"Жоао Фонсека", tour:"atp", rank:null, code:"TBD", kind:"injury", sig:"wd_mid", auto:true,
+   en:"announced his withdrawal from Brisbane on Wednesday.",
+   ru:"announced his withdrawal from Brisbane on Wednesday.",
+   src:"https://www.rotowire.com/tennis/news.php?view=injuries", srcName:"RotoWire"},
+  {ts:"2026-12-26 12:00", who:"Jack Draper", whoRu:"Джек Дрейпер", tour:"atp", rank:null, code:"TBD", kind:"injury", sig:"wd_mid", auto:true,
+   en:"announced on Thursday that he will not compete in Australia to start the 2027 season.",
+   ru:"announced on Thursday that he will not compete in Australia to start the 2027 season.",
+   src:"https://www.rotowire.com/tennis/news.php?view=injuries", srcName:"RotoWire"},
   {ts:"2026-11-26 12:00", who:"Jannik Sinner", whoRu:"Янник Синнер", tour:"atp", rank:2, code:"TBD", kind:"injury", sig:"wd_mid", auto:true,
    en:"Sinner announced earlier this week that he underwent knee surgery on his iliotibial band.",
    ru:"Sinner announced earlier this week that he underwent knee surgery on his iliotibial band.",
