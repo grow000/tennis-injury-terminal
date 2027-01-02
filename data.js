@@ -3,7 +3,7 @@
    а новые записи RotoWire печатает заготовками для вставки в NEWS. */
 
 /* Когда данные последний раз сверяли с источниками (MSK). */
-const UPDATED = "2027-01-02 00:38";
+const UPDATED = "2027-01-02 08:21";
 
 /* Турнир, ради которого считается вкладка риска. */
 const EVENT = {name:"US Open", mainDraw:"2026-08-30"};
@@ -149,6 +149,10 @@ const TOURN = {
 /* tour — atp/wta, rank — место в рейтинге на 25.08.2026 (live-tennis.eu),
    repl — кто вошёл в сетку вместо снявшегося. */
 const NEWS = [
+  {ts:"2027-01-01 12:00", who:"Cameron Norrie", whoRu:null, tour:"atp", rank:null, code:"B", kind:"injury", sig:"wd_mid", auto:true,
+   en:"withdrew from Brisbane before his first round match.",
+   ru:"снялся с <b>Brisbane</b> перед матчем первого круга из-за <span class='flag'>спины</span>.",
+   src:"https://www.rotowire.com/tennis/news.php?view=injuries", srcName:"RotoWire"},
   {ts:"2026-12-26 12:00", who:"Joao Fonseca", whoRu:"Жоао Фонсека", tour:"atp", rank:null, code:"TBD", kind:"injury", sig:"wd_mid", auto:true,
    en:"announced his withdrawal from Brisbane on Wednesday.",
    ru:"announced his withdrawal from Brisbane on Wednesday.",
